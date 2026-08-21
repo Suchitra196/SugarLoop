@@ -1,0 +1,6 @@
+{
+  "name": "SugarLoop",
+  "description": "SugarLoop - Sugarcane Biomass Decision Support System & Circular Bioeconomy Platform powered by BAAI/bge-m3 semantic intelligence and GIS transport corridor optimization.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
